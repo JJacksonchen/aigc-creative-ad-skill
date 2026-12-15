@@ -79,7 +79,7 @@ python3 scripts/product_pack_prep.py \
   --out-dir /path/to/product_pack \
   --crop-open-top 0.14   # 可选：自动裁除用户截图顶部手绘标注/黄条
 
-# 2. 用 read_file 目检 prod_pack/prod_pack_qc_400.png（确认 ≥65% 占高 + 0 错笔划 + 0 脏标注）
+# 2. 用宿主多模态看图工具目检 prod_pack/prod_pack_qc_400.png（确认 ≥65% 占高 + 0 错笔划 + 0 脏标注）
 
 # 3. Phase 4 调用升级版 happywan_gen.py（自动 4:4:4 零色度降采样，或加 --lossless-refs 无损 PNG 上传！）
 python3 scripts/happywan_gen.py \
