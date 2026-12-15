@@ -2,7 +2,7 @@
 name: AIGC创意广告
 description: >-
   跨平台、跨 Agent 通用的端到端 AIGC 创意广告与叙事短片导演系统（适配 E-Mate / WorkBuddy / Claude Code / Codex / Antigravity 等各类 Agent；零内置凭据、开箱即用）。
-  覆盖完整四阶段门禁工作流（Phase 1 建档×时长/画幅确认×题材菜单自选 → Phase 2 核心卖点与利益点拆解确认表 + V19 策略卖法诊断 + 5–10 个必含「💎承接卖点/利益点 + 🎯给谁看（精准人群画像）+ 可点击参考原片链接 + 毫秒节奏与精髓机关」的差异化方向提案，同回合双项联合确认 → Phase 3 V18去AI味×V27防塞爆双检定稿脚本 + 宿主原生生图定妆 + V28 1080px 零重绘真品双锚包 + 1080px 移动端零截断 4A 分镜故事板 PNG → Phase 4 客户回复「确认产出」后启动 HappyWan / Seedance 双引擎默认 720P 出片 + 10x 并发显微质检 + 25s 单通道广播级母版与 <25MB 分享版直出）。
+  覆盖完整四阶段门禁工作流（Phase 1 建档×时长/画幅确认×题材菜单自选 → Phase 2 核心卖点与利益点拆解确认表 + V19 策略卖法诊断 + V30 商业转化双闸[VP-01..05 开头人群宽度×真受众零错位×场景痛点对齐×卖点1秒肉眼可视化] + 5–10 个必含「💎承接卖点/利益点 + 🎯给谁看（真受众×宽口检验）+ 1秒可视化方案 + 可点击参考原片链接 + 毫秒节奏与精髓机关」的差异化方向提案，同回合双项联合确认 → Phase 3 V30自检矩阵×V18去AI味×V27防塞爆双检定稿脚本 + 宿主原生生图定妆 + V28 1080px 零重绘真品双锚包 + 1080px 移动端零截断 4A 分镜故事板 PNG → Phase 4 客户回复「确认产出」后启动 HappyWan / Seedance 双引擎默认 720P 出片 + 10x 并发显微质检 + 25s 单通道广播级母版与 <25MB 分享版直出）。
   默认首选视频引擎为 **阿里 HappyWan 优速版（`happywan-prime`）· `720P`**（同时支持备选/按需切换 **火山 Seedance `720p`**，均支持按需升 `1080P`）、生图直接调度宿主 Agent 支持的图像能力、爆款采风按「已连接 RedFox 外部连接/MCP → 个人抖音 CLI（dy/douyin-dl）→ 内置已转写爆款段子库+联网搜索」三级自动降级。
   当用户提到「AIGC创意广告 / 创意广告 / 创意带货短视频 / 爆款广告复刻 / 广告脚本 / 分镜故事板 / 爽剧广告 / 反转广告 / 外星人带货 / 品牌短片 / HappyWan / Seedance 广告出片」时激活本技能。
 ---
@@ -52,8 +52,8 @@ python3 scripts/check_env.py
   4. **V19 商业卖法升维建议（[v19-strategic-selling-diagnosis-gate.md](./references/v19-strategic-selling-diagnosis-gate.md)）**：先认同原卖点底座，给出 2–3 把跳出常规口播的新评价尺子 / 对比参照系；
   5. **合规与口径红线**：法规免责边界（蓝帽子/医疗/广告法）、品牌字写法与特殊多音字读音锁（如 `量[liáng]眼定制`）。
 - **交付件 2B｜`5–10` 个跨形态差异化创意方向 + 总监首推**：按 **V29 混合采风律**（50% 秒配内置已转写真片库 + 50% 通过 RedFox / 个人抖音 CLI 并发实采），**🔥 每条方向必须完整披露 7 项决策情报**：
-  1. **🎯 给谁看（核心人群画像 · 必填！）**：写清 **身份与年龄段 + 高频真实痛点场景 + 为何这批人会停滑并转发给同事/闺蜜**（严禁写“全年龄段/有需求的人”等空话！）；
-  2. **💎 承接核心卖点与利益点（显式映射上方 2A 表 · 必填！）**：明确标出本方向主打上方哪 1–2 条主卖点 + 哪条用户利益点，并写清 **「哪条进台词笑点、哪条交实拍产品/UI 视觉承载」**（坚持反卖点塞爆，绝不把 4 个参数硬塞进一句 40 字包袱底！）；
+  1. **🎯 给谁看（真实核心受众 × 开头人群宽度校验 · [v30](./references/v30-audience-width-scenario-proof-gate.md) `VP-01/VP-02` 必填！）**：严锁产品真实购买/使用受众（一票否决女性品用男性视角等受众错位），同时要求 **开头 0–5s 瞄准真实核心受众里覆盖面最宽（`≥70%`）的共性高频瞬间**（严禁拿极小众矛盾堵死开场流量！）；
+  2. **💎 承接卖点 × 场景痛点 × 1 秒可视化方案（[v30](./references/v30-audience-width-scenario-proof-gate.md) `VP-03/VP-04` × 映射 2A 表 · 必填！）**：明确标出主打哪 1–2 条主卖点与真实使用场景痛点，**必须写清每条主卖点的「1 秒肉眼可视化画面（物理对比/实体隐喻/真实使用现场）」**，绝不只靠嘴念或抽象光球糊弄；
   3. **黄金前 3 秒起爆钩子**（`0.0–0.3s` 零前摇直入冲突，详见 [v20-golden-3s-hook-architecture.md](./references/v20-golden-3s-hook-architecture.md)）；
   4. **真实参考原片直达链接**（平台 + 创作者 + 原片标题 + 实采点赞/转发数据 + 可点击直达 URL，严禁看标题编造或放过期链接！）；
   5. **原片喜剧精髓机关 & 毫秒节奏波形**（[v27-deep-viral-essence-rhythm-replication.md](./references/v27-deep-viral-essence-rhythm-replication.md)：起爆点 / 中位句长 `7.5–12` 字 / `35%–48%` 静默视觉留白 / `1.2–3.0s` 骤停死寂真空 / `≤9` 字 Callback 尾刀）；
@@ -63,7 +63,7 @@ python3 scripts/check_env.py
 ### Phase 3｜双检定稿脚本 + V28 真品双锚 + `1080px` 零截断 4A 故事板 PNG（三轮并发收口）
 用户选定方向后，**严禁跳过故事板直接出视频**！按 V29 三轮并发快车道收口：
 1. **定稿脚本 + 0.13s 统一双检**：
-   - 由当前主模型亲笔直写逐拍脚本（含 V17 人物灵魂卡、V18 两轮去 AI 味对照表、V21 物理常识防呆、V23 定制结局）；
+   - 由当前主模型亲笔直写逐拍脚本（含 **V30 人群宽度 × 场景痛点 × 卖点可视化自检矩阵**、V17 人物灵魂卡、V18 两轮去 AI 味对照表、V21 物理常识防呆、V23 定制结局）；
    - 必须跑通确定性双检（`0 FAIL`）：
      ```bash
      python3 scripts/fast_preflight.py --script script.md --duration 45
@@ -118,6 +118,7 @@ python3 scripts/check_env.py
 
 | 场景 / 需求 | 对应核心参考文档 |
 |---|---|
+| **🔥 V30 开头人群宽度 × 真受众铁锁 × 卖点 1 秒可视化** | [v30-audience-width-scenario-proof-gate.md](./references/v30-audience-width-scenario-proof-gate.md) |
 | **四阶段客户门禁与故事板规范** | [v26-four-phase-client-workflow-storyboard.md](./references/v26-four-phase-client-workflow-storyboard.md) |
 | **全链路极速提效与防返工规范** | [v29-high-velocity-production-engine.md](./references/v29-high-velocity-production-engine.md) |
 | **原生首遍高精真品锁（PF-01..08）** | [v28-native-first-pass-product-fidelity-lock.md](./references/v28-native-first-pass-product-fidelity-lock.md) |
