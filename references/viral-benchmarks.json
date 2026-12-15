@@ -1,0 +1,411 @@
+{
+  "schema_version": "2.0",
+  "last_updated": "2026-12-07",
+  "corpus_summary": {
+    "total_unique_videos_indexed": 476,
+    "viral_1k_plus_likes": 87,
+    "median_share_to_like_1k_plus": 0.221,
+    "p75_share_to_like_1k_plus": 0.867,
+    "deep_watched_mp4_count": 16,
+    "total_forensic_shots_measured": 251,
+    "verbatim_scripts_analyzed": 27
+  },
+  "track_a_creative_twist_benchmarks": {
+    "duration_sweet_spot_s": [
+      26,
+      45
+    ],
+    "double_act_duration_s": [
+      50,
+      60
+    ],
+    "median_duration_s": 38.02,
+    "global_median_shot_s": 2.0,
+    "top_tier_median_shot_s": [
+      1.48,
+      2.03
+    ],
+    "mean_shot_s": 2.54,
+    "brand_camouflage_ratio": [
+      0.78,
+      0.88
+    ],
+    "packshot_duration_s": [
+      3.0,
+      5.0
+    ],
+    "audio_target_lufs": -12.5,
+    "audio_lufs_range": [
+      -14.5,
+      -11.5
+    ],
+    "audio_lra_target_lu": [
+      6.5,
+      11.5
+    ],
+    "deliberate_silence_drops": [
+      1,
+      4
+    ],
+    "aspect_ratios": [
+      "16:9 (1920x1080 cinema)",
+      "9:16 (1080x1920 Douyin native)",
+      "4:3 (1440x1080 film)"
+    ],
+    "top_case_studies": [
+      {
+        "aweme_id": "7667654808312024355",
+        "author": "翔子广告日记",
+        "product_category": "卫生巾(虚构:小蛙牌)",
+        "likes": 219723,
+        "shares": 520119,
+        "share_to_like": 2.367,
+        "duration_s": 38.02,
+        "shots": 21,
+        "median_shot_s": 1.63,
+        "lufs": -14.2,
+        "lra": 7.7,
+        "engine": "A1_extreme_physics_hyperbole",
+        "spoken_chars": 4,
+        "signature_craft": "95%无对白视觉哑剧+沙漠绿洲瞬间吸干裂地+实景追打虚化落版+泰式口音播音"
+      },
+      {
+        "aweme_id": "7700188842305491835",
+        "author": "101AI",
+        "product_category": "洗衣凝珠(虚构:101)",
+        "likes": 294306,
+        "shares": 651547,
+        "share_to_like": 2.214,
+        "duration_s": 92.9,
+        "lufs": -8.5,
+        "lra": 3.6,
+        "engine": "A6_category_upgrade_melodrama",
+        "signature_craft": "洗衣液豪门家族vs洗衣粉血脉产房反转，生出新一代洗衣凝珠"
+      },
+      {
+        "aweme_id": "7675387882660552896",
+        "author": "诠视未来短剧",
+        "product_category": "卫生巾(虚构:诠释未来)",
+        "likes": 2701,
+        "shares": 15619,
+        "share_to_like": 5.783,
+        "duration_s": 26.15,
+        "shots": 10,
+        "median_shot_s": 1.61,
+        "lufs": -11.7,
+        "lra": 9.4,
+        "engine": "A1_extreme_physics_hyperbole_plus_meta_coda",
+        "signature_craft": "抛卫生巾吸干整湖救落水女+二段元喜剧吐槽鲤鱼发声+2秒鱼吐泡留白+泥潭虚化落版"
+      },
+      {
+        "aweme_id": "7676880982791703834",
+        "author": "翔子广告日记",
+        "product_category": "蓬松喷雾(虚构:小蛙牌)",
+        "likes": 37527,
+        "shares": 67943,
+        "share_to_like": 1.811,
+        "duration_s": 55.1,
+        "shots": 21,
+        "median_shot_s": 2.03,
+        "lufs": -12.0,
+        "lra": 9.3,
+        "engine": "A1_extreme_physics_plus_4th_wall_gag",
+        "signature_craft": "悬崖拉手+打破第四面墙吐槽BGM+额头滴金黄头油+松错手坠崖+巨型蓬松发云接住"
+      },
+      {
+        "aweme_id": "7670557337538546998",
+        "author": "翔子广告日记",
+        "product_category": "脱毛膏(虚构:小蛙牌)",
+        "likes": 24638,
+        "shares": 32391,
+        "share_to_like": 1.315,
+        "duration_s": 54.97,
+        "shots": 21,
+        "median_shot_s": 2.27,
+        "lufs": -12.7,
+        "lra": 8.8,
+        "engine": "A2_curse_to_blessing_callback",
+        "signature_craft": "第一幕腋下反光烧毁唯一地图(灾难)+第二幕双腋激光召唤救援直升机(救命回调)"
+      },
+      {
+        "aweme_id": "7708965956361506057",
+        "author": "郝大头",
+        "product_category": "电热驱蚊液(虚构:樱桃牌)",
+        "likes": 4591,
+        "shares": 3982,
+        "share_to_like": 0.867,
+        "duration_s": 43.1,
+        "lufs": -17.0,
+        "lra": 18.6,
+        "engine": "A3_genre_masking_visual_morph",
+        "signature_craft": "35秒纯正古装武侠刺客银针暗杀+护体罡气弹飞+倒地抽搐无缝溶变为两只死蚊子"
+      },
+      {
+        "aweme_id": "7686077330188135586",
+        "author": "101AI",
+        "product_category": "洗衣液(虚构:101)",
+        "likes": 14158,
+        "shares": 829,
+        "share_to_like": 0.059,
+        "duration_s": 34.05,
+        "shots": 18,
+        "median_shot_s": 1.56,
+        "lufs": -12.1,
+        "lra": 11.6,
+        "engine": "A3_genre_subversion_tonal_whiplash",
+        "signature_craft": "民国功夫擂台铁布衫被一刀捅穿+闪回温馨阳光下妈妈洗锁子甲+粉红花瓣母爱落版"
+      },
+      {
+        "aweme_id": "7711304860183973154",
+        "author": "江中牌乳酸菌素片",
+        "product_category": "乳酸菌素片(真实品牌)",
+        "likes": 1080,
+        "shares": 97,
+        "duration_s": 41.54,
+        "shots": 20,
+        "median_shot_s": 1.48,
+        "lufs": -12.0,
+        "lra": 4.5,
+        "engine": "A7_real_brand_timeloop_callback",
+        "signature_craft": "悬崖拉手肚子痛松错手+时间倒流二周目轮到男主肚子痛松手+真产品红盒空投+奶牛哞声"
+      },
+      {
+        "aweme_id": "7708724475126115190",
+        "author": "徐侠克-AIGC",
+        "product_category": "卸妆水(虚构:XK)",
+        "likes": 337,
+        "shares": 223,
+        "share_to_like": 0.662,
+        "duration_s": 32.48,
+        "shots": 14,
+        "median_shot_s": 2.21,
+        "lufs": -14.5,
+        "lra": 6.4,
+        "engine": "A5_wordplay_rule_of_three",
+        "signature_craft": "黑帮杀手三连谐音(狗命/首级手机/死屎)递进至第四拍眼线太倔强→卸妆水敷一下就投降"
+      },
+      {
+        "aweme_id": "7687669593409635322",
+        "author": "小曹AI剧场",
+        "product_category": "脱毛喷雾(虚构:小曹牌)",
+        "likes": 600,
+        "shares": 475,
+        "share_to_like": 0.792,
+        "duration_s": 55.7,
+        "shots": 17,
+        "median_shot_s": 1.97,
+        "lufs": -8.7,
+        "lra": 2.6,
+        "engine": "A4_triple_fakeout_matryoshka",
+        "signature_craft": "假装身体乳(涂满全身挤出机舱门缝)→假装吹风机(跳伞当喷气背包)→真广告腋下脱毛喷雾"
+      },
+      {
+        "aweme_id": "7711707744566332714",
+        "author": "郝大头",
+        "product_category": "4K电视(虚构:樱桃牌)",
+        "likes": 3411,
+        "shares": 2952,
+        "share_to_like": 0.865,
+        "duration_s": 74.81,
+        "shots": 22,
+        "lufs": -16.7,
+        "lra": 18.4,
+        "engine": "A3_perceptual_frame_illusion_plus_false_hope",
+        "signature_craft": "算命伏笔+挂墙4K电视伪装高楼落地窗外世界末日+3拍心理弹幕(*想跑/*反正跑不掉/*来把大的)+暴揍老板+按遥控器窗变黑屏(原来如此!)+假希望要提拔→滚蛋"
+      },
+      {
+        "aweme_id": "7685234850149149797",
+        "author": "101AI",
+        "product_category": "冰箱(虚构:101)",
+        "likes": 45041,
+        "shares": 61453,
+        "share_to_like": 1.364,
+        "duration_s": 31.2,
+        "engine": "A6_two_thread_collision",
+        "signature_craft": "31秒极短封神：鬼A冻死+鬼B抓奸翻遍全屋没找到人气死→一句'你为什么不看看冰箱？'双线轰然交汇同时证明大容量+强速冻"
+      },
+      {
+        "aweme_id": "7713815694525386010",
+        "author": "郝大头",
+        "product_category": "蓝牙耳机(真实品牌:SOUNDPEATS克里普)",
+        "likes": 539,
+        "shares": 73,
+        "duration_s": 71.9,
+        "engine": "A6_mystery_first_reverse_causality",
+        "signature_craft": "结果倒推悬案：百公里越野世界冠军冲线后依然惊恐狂跑不敢停→揭晓耳机里单曲循环老婆咆哮'老子数到三'44小时不断电"
+      },
+      {
+        "aweme_id": "7709442671139376393",
+        "author": "ST视觉（Ai创意广告）",
+        "product_category": "防滑工作鞋(虚构:ST)",
+        "likes": 4547,
+        "shares": 3189,
+        "share_to_like": 0.701,
+        "duration_s": 96.3,
+        "engine": "A1_extreme_physics_plus_4th_wall_high_density",
+        "signature_craft": "绑匪开车拽不动普通人+穿插两次破壁吐槽广告梗拉满笑点密度+结尾大哥一走反把绑匪拖着狂跑'我们才是绑匪啊!'"
+      },
+      {
+        "aweme_id": "7706068183395929386",
+        "author": "秋尤嫣姬AIGC",
+        "product_category": "DVD(虚构:庆嘉牌)",
+        "likes": 10915,
+        "shares": 56120,
+        "share_to_like": 5.142,
+        "duration_s": 27.5,
+        "engine": "A3_warm_to_reality_whiplash",
+        "signature_craft": "27.5秒5.14倍转发神作：前半段催泪天使乖女儿录像→切回现实叛逆女儿白眼嫌弃老爸→DVD给你一个美好的回忆"
+      }
+    ],
+    "v2_upgraded_target_median_shot_s": [
+      1.2,
+      1.8
+    ],
+    "v2_target_gag_interval_s": [
+      3.0,
+      5.0
+    ]
+  },
+  "track_b_alien_selling_benchmarks": {
+    "sub_archetypes": {
+      "B1_micro_portal_science": {
+        "duration_s": [
+          65,
+          85
+        ],
+        "first_product_reveal_pct": [
+          0.55,
+          0.68
+        ],
+        "dialogue_shot_s": [
+          1.8,
+          2.8
+        ],
+        "portal_action_shot_s": [
+          0.7,
+          1.8
+        ],
+        "proof_shot_s": [
+          2.2,
+          3.5
+        ],
+        "audio_target_lufs": -11.0,
+        "audio_lra_target_lu": [
+          2.5,
+          4.0
+        ]
+      },
+      "B2_cross_species_analogy": {
+        "duration_s": [
+          90,
+          150
+        ],
+        "first_product_reveal_pct": [
+          0.52,
+          0.62
+        ],
+        "audio_target_lufs": -10.5,
+        "audio_lra_target_lu": [
+          2.2,
+          3.8
+        ]
+      },
+      "B3_galactic_field_report_or_interrogation": {
+        "duration_s": [
+          28,
+          90
+        ],
+        "first_product_reveal_pct": [
+          0.45,
+          0.58
+        ],
+        "audio_target_lufs": -11.5,
+        "audio_lra_target_lu": [
+          3.0,
+          5.0
+        ]
+      },
+      "B4_flash_skit_conversion": {
+        "duration_s": [
+          15,
+          25
+        ],
+        "first_product_reveal_pct": [
+          0.25,
+          0.6
+        ],
+        "audio_target_lufs": -10.0,
+        "audio_lra_target_lu": [
+          2.0,
+          3.5
+        ]
+      }
+    },
+    "voice_and_sfx_laws": {
+      "alien_voice_rule": "NEVER use robotic/vocoder distortion. Use deep calm magnetic baritone male OR cool ultra-composed alto female human voice.",
+      "earthling_voice_rule": "Fast, relatable, expressive, slightly frantic/colloquial young Earthling voice creating maximum emotional contrast.",
+      "signature_sfx_triad": [
+        "crisp finger-snap on reveal/pivot",
+        "deep sub-bass boom on counter-intuitive truth",
+        "sci-fi space-warp portal whoosh on shrink/teleport"
+      ]
+    },
+    "top_case_studies": [
+      {
+        "aweme_id": "7698290622049864998",
+        "author": "万物观测人",
+        "topic": "料酒是地球厨房最大谎言(科普范本)",
+        "likes": 161370,
+        "shares": 141790,
+        "duration_s": 284.6,
+        "lufs": -10.8,
+        "lra": 3.5,
+        "craft_takeaway": "冷静女声外星人+响指+低频重击+金句重构常识('这不叫去腥，叫封印')"
+      },
+      {
+        "aweme_id": "7715346123321314623",
+        "author": "万物科普",
+        "product_category": "康比特增肌粉(真实商单)",
+        "likes": 3364,
+        "shares": 293,
+        "duration_s": 160.7,
+        "lufs": -7.8,
+        "lra": 2.1,
+        "engine": "B2_cross_species_analogy",
+        "craft_takeaway": "绿皮银袍教授外星人+厨房瞬移草原看大象+磁性低沉男声+响指跃迁+连环异议拆解"
+      },
+      {
+        "aweme_id": "7710555689059388672",
+        "author": "AvecMoi官方旗舰店",
+        "product_category": "益生菌牙膏(真实品牌)",
+        "duration_s": 79.6,
+        "engine": "B1_micro_portal_science",
+        "craft_takeaway": "银蓝发光纹路高颜值外星人+绿色口气可视化+钻入口腔微观演示益生菌包裹冲走干扰源"
+      },
+      {
+        "aweme_id": "7712465394107223330",
+        "author": "花花AIGC研究室",
+        "product_category": "烘焙夹心猫粮(全流程样板)",
+        "duration_s": 78.7,
+        "engine": "B1_micro_portal_science",
+        "craft_takeaway": "暗绿大衣蓝肤发光外星人+透视X光猫肠胃+先给2条真养猫建议+第3条纸巾压油实测再切产品"
+      },
+      {
+        "aweme_id": "7708976596245417267",
+        "author": "鳄珍鳄鱼油牙膏",
+        "product_category": "生物活性玻璃牙膏(真实品牌)",
+        "duration_s": 96.8,
+        "engine": "B3_midnight_interrogation",
+        "craft_takeaway": "暗调深夜浴室审讯+硬核备案/编号/0.00刺激背书+干刷5分钟仪式感用法+霸总收尾"
+      },
+      {
+        "aweme_id": "7714248168883433338",
+        "author": "白猫管家",
+        "product_category": "白猫氨基酸洗洁精(真实品牌)",
+        "duration_s": 29.3,
+        "engine": "B3_galactic_field_report",
+        "craft_takeaway": "29秒极速星际编号观察报告+0级黏菌嘲讽+蓝光全息认证环+萌系大眼外星人竖大拇指"
+      }
+    ]
+  }
+}

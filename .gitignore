@@ -1,0 +1,23 @@
+# Secrets & local env (NEVER commit!)
+.env
+*.env
+!.env.example
+secrets/
+credentials/
+
+# Python & OS caches
+__pycache__/
+*.py[cod]
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Runtime working artifacts
+outputs/
+raw/
+qc/
+work/
+*.mp4
+*.mov
+*.wav
+*.tmp
